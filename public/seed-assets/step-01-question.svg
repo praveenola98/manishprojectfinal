@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="20" fill="#F4EAD6"/>
+  <rect x="44" y="42" width="512" height="366" rx="16" fill="#FCF7EE" stroke="#D4B46A" stroke-width="1.5"/>
+  <rect x="128" y="96" width="344" height="278" rx="14" fill="#FFFDF8" stroke="#C9A86A" stroke-width="1.5"/>
+  <path d="M168 134H256" stroke="#79131E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="168" y1="166" x2="432" y2="166" stroke="#E8D8B8" stroke-width="2"/>
+  <line x1="168" y1="202" x2="394" y2="202" stroke="#E8D8B8" stroke-width="2"/>
+  <line x1="168" y1="238" x2="416" y2="238" stroke="#E8D8B8" stroke-width="2"/>
+  <line x1="168" y1="274" x2="352" y2="274" stroke="#E8D8B8" stroke-width="2"/>
+  <circle cx="422" cy="322" r="28" fill="#79131E" opacity="0.1"/>
+  <path d="M422 300L426 318L444 322L426 326L422 344L418 326L400 322L418 318L422 300Z" fill="#79131E"/>
+  <text x="168" y="330" font-family="Cormorant Garamond, Georgia, serif" font-size="21" font-style="italic" fill="#2A1400">Your question &amp; birth details</text>
+</svg>

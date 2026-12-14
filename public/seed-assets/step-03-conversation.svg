@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="20" fill="#DFBE73"/>
+  <rect x="86" y="102" width="428" height="292" rx="18" fill="#FCF7EE" stroke="#B88E3D" stroke-width="2"/>
+  <rect x="106" y="122" width="388" height="252" rx="12" fill="#FFFDF9" stroke="#E7D4AD" stroke-width="1.2"/>
+  <text x="300" y="182" text-anchor="middle" font-family="Karla, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#8B6422">YOUR CONVERSATION</text>
+  <text x="300" y="236" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="36" font-weight="600" fill="#2A1400">At a time that works</text>
+  <path d="M300 264L305 280L321 285L305 290L300 306L295 290L279 285L295 280L300 264Z" fill="#79131E"/>
+  <text x="300" y="340" text-anchor="middle" font-family="Karla, sans-serif" font-size="14" fill="#6D5037">One-to-one with Astrologer Manish</text>
+</svg>

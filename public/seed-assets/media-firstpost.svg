@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs><linearGradient id="g5" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#212B22"/><stop offset="1" stop-color="#0E140E"/></linearGradient></defs>
+  <rect width="640" height="420" rx="20" fill="url(#g5)"/>
+  <rect x="24" y="24" width="592" height="372" rx="14" stroke="#D4B46A" stroke-opacity="0.35"/>
+  <text x="48" y="88" font-family="Karla, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#D4B46A">MEDIA COVERAGE</text>
+  <text x="48" y="168" font-family="Cormorant Garamond, Georgia, serif" font-size="48" font-weight="700" fill="#FCF7EE">Firstpost</text>
+  <text x="48" y="222" font-family="Karla, sans-serif" font-size="20" fill="#E8D8B8">Grounded guidance on career transitions and timing</text>
+  <line x1="48" y1="286" x2="220" y2="286" stroke="#D4B46A" stroke-width="1.5"/>
+  <text x="48" y="334" font-family="Karla, sans-serif" font-size="16" fill="#D4B46A">Press Spotlight · Manish Astrology</text>
+</svg>

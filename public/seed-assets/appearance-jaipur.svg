@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <defs><linearGradient id="ap1" x1="0" y1="0" x2="420" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#3A1118"/><stop offset="1" stop-color="#1E070A"/></linearGradient></defs>
+  <rect width="420" height="520" rx="22" fill="url(#ap1)"/>
+  <rect x="20" y="20" width="380" height="480" rx="16" stroke="#D4B46A" stroke-opacity="0.38"/>
+  <circle cx="210" cy="200" r="95" stroke="#D4B46A" stroke-opacity="0.28"/>
+  <circle cx="210" cy="200" r="65" stroke="#D4B46A" stroke-opacity="0.2" stroke-dasharray="4 4"/>
+  <path d="M210 140L219 191L270 200L219 209L210 260L201 209L150 200L201 191L210 140Z" fill="#D4B46A" opacity="0.88"/>
+  <text x="210" y="366" text-anchor="middle" font-family="Karla, sans-serif" font-size="13" letter-spacing="3" fill="#D4B46A">JAIPUR SYMPOSIUM</text>
+  <text x="210" y="408" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="600" fill="#FCF7EE">Jyotish Samvaad</text>
+  <text x="210" y="446" text-anchor="middle" font-family="Karla, sans-serif" font-size="15" fill="#E8D8B8">Keynote on Kundali &amp; Timing</text>
+</svg>

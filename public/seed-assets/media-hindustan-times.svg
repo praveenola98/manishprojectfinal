@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#351109"/><stop offset="1" stop-color="#190804"/></linearGradient></defs>
+  <rect width="640" height="420" rx="20" fill="url(#g1)"/>
+  <rect x="24" y="24" width="592" height="372" rx="14" stroke="#D4B46A" stroke-opacity="0.35"/>
+  <circle cx="520" cy="96" r="64" stroke="#D4B46A" stroke-opacity="0.18"/>
+  <text x="48" y="88" font-family="Karla, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#D4B46A">MEDIA COVERAGE</text>
+  <text x="48" y="168" font-family="Cormorant Garamond, Georgia, serif" font-size="48" font-weight="700" fill="#FCF7EE">Hindustan Times</text>
+  <text x="48" y="222" font-family="Karla, sans-serif" font-size="20" fill="#E8D8B8">Vedic Kundali clarity for modern life decisions</text>
+  <line x1="48" y1="286" x2="220" y2="286" stroke="#D4B46A" stroke-width="1.5"/>
+  <text x="48" y="334" font-family="Karla, sans-serif" font-size="16" fill="#D4B46A">Featured Editorial · Manish Astrology</text>
+</svg>

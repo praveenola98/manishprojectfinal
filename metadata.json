@@ -1,0 +1,6 @@
+{
+  "name": "Manish Astrology",
+  "description": "Personal Vedic astrology consultations, kundali guidance, and bilingual booking portal by Astrologer Manish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

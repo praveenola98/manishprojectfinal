@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 72" fill="none">
+  <g transform="translate(6,6)">
+    <circle cx="30" cy="30" r="27" stroke="#2A1400" stroke-width="1.6" fill="#FCF7EE"/>
+    <circle cx="30" cy="30" r="22" stroke="#D4B46A" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+    <path d="M30 8C34 19 37 22 48 30C37 33 34 39 30 52C26 39 23 33 12 30C23 22 26 19 30 8Z" fill="#79131E" opacity="0.92"/>
+    <path d="M30 16C32.5 23 35 26 42 30C35 34 32.5 37 30 44C27.5 37 25 34 18 30C25 26 27.5 23 30 16Z" fill="#D4B46A"/>
+    <circle cx="30" cy="30" r="4" fill="#FCF7EE"/>
+  </g>
+  <text x="72" y="34" font-family="Cormorant Garamond, Georgia, serif" font-size="19.5" font-weight="700" letter-spacing="0.6" fill="#111629">MANISH ASTROLOGY</text>
+  <text x="73" y="51" font-family="Karla, sans-serif" font-size="8.6" font-weight="600" letter-spacing="1.5" fill="#79131E">VEDIC KUNDALI &amp; PERSONAL GUIDANCE</text>
+</svg>
